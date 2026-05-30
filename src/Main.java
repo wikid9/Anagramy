@@ -11,6 +11,7 @@ public class Main{
      * @param args - nie uzywamy
      */
     public static void main(String[] args){
+        System.out.printf("Program na zaliczenie.\n");
         //wczytywanie napisów do sprawdzenia
         String napis1 = wczytajNapis("Podaj pierwszy napis: \n");
         String napis2 = wczytajNapis("Podaj drugi napis: \n");
