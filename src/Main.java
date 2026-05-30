@@ -11,7 +11,7 @@ public class Main{
      * @param args - nie uzywamy
      */
     public static void main(String[] args){
-        System.out.printf("Program na zaliczenie.\n");
+        System.out.printf("Pragram na zaliczenie sprawdzający czy dwa napisy są anagramami.");
         //wczytywanie napisów do sprawdzenia
         String napis1 = wczytajNapis("Podaj pierwszy napis: \n");
         String napis2 = wczytajNapis("Podaj drugi napis: \n");
